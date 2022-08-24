@@ -26,7 +26,7 @@ API를 사용하려면 V-ARCHIVE 클라이언트 실행 파일이 위치한 폴�
 | ![](https://v-archive.net/static/images/jackets/369.jpg) | Voyage | TECHNIKA 1 | SOPHI |
 | ![](https://v-archive.net/static/images/jackets/459.jpg) | Voyage | V EXTENSION 2 | makou |
 
-#### DLC목록 (2022.08 현재)
+#### DLC명 목록 (2022.08 현재)
 - RESPECT
 - V EXTENSION
 - V EXTENSION 2
