@@ -27,6 +27,7 @@ API를 사용하려면 V-ARCHIVE 클라이언트 실행 파일이 위치한 폴�
 | ![](https://v-archive.net/static/images/jackets/459.jpg) | Voyage | V EXTENSION 2 | makou |
 
 #### DLC명 목록 (2022.08 현재)
+DLC명은 게임내에 표시되는대로 입력해야합니다. 디모팩이라고 해서 DEEMO로 입력하는게 아니라 COLLABORATION 이라고 입력해야 매칭됩니다.
 - RESPECT
 - V EXTENSION
 - V EXTENSION 2
