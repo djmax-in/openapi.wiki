@@ -14,7 +14,7 @@ API를 사용하려면 V-ARCHIVE 클라이언트 실행 파일이 위치한 폴�
 | token| 95d6c422-52b4-4016-8587-38c46a2e7917 | HTTP Request Header `Authorization`에 입력 |
 
 ### 제목이 같은 곡에 대한 처리
-99% 이상의 곡이 유니크한 제목을 가지고 있지만, 일부 제목이 같은 곡들은 DLC명이나 작곡가명을 추가로 지정해야 구분할 수 있습니다.
+99% 이상의 곡이 유니크한 제목을 가지고 있지만, 일부 제목이 같은 곡들은 DLC명이나 작곡가명을 추가로 지정해야 구분할 수 있습니다. 아래의 제목이 같은 곡들 외에는 곡 제목만 입력하게 구현하는게 더 간단합니다. 작곡가명이나 DLC명까지 정확히 매칭시키기 어려울 수 있기 때문입니다.
 
 #### 제목이 같은 곡들 (2022.08 현재)
 | 자켓이미지 | 제목 | DLC | 작곡가 |
@@ -25,6 +25,23 @@ API를 사용하려면 V-ARCHIVE 클라이언트 실행 파일이 위치한 폴�
 | ![](https://v-archive.net/static/images/jackets/170.jpg) | Urban Night | EMOTIONAL S. | hYO|
 | ![](https://v-archive.net/static/images/jackets/369.jpg) | Voyage | TECHNIKA 1 | SOPHI |
 | ![](https://v-archive.net/static/images/jackets/459.jpg) | Voyage | V EXTENSION 2 | makou |
+
+#### DLC목록 (2022.08 현재)
+- RESPECT
+- V EXTENSION
+- V EXTENSION 2
+- PORTABLE 1
+- PORTABLE 2
+- PORTABLE 3
+- EMOTIONAL S.
+- COLLABORATION
+- TRILOGY
+- BLANK SQUARE
+- CLAZZIQUAI
+- TECHNIKA 1
+- TECHNIKA 2
+- TECHNIKA 3
+- TECHNIKA T&Q
 
 # API 상세
 ## POST /client/open/{userNo}/score
