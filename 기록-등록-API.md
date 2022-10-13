@@ -25,8 +25,8 @@ https://v-archive.net/archive/DEV/board
 |-|-|-|-|
 | ![](https://v-archive.net/static/images/jackets/2.jpg) | Alone | RESPECT | Marshmello |
 | ![](https://v-archive.net/static/images/jackets/441.jpg) | Alone | RESPECT | Nauts|
-| ![](https://v-archive.net/static/images/jackets/267.jpg) | Urban Night | CLAZZIQUAI | Electronic Boutique |
-| ![](https://v-archive.net/static/images/jackets/170.jpg) | Urban Night | EMOTIONAL S. | hYO|
+| ![](https://v-archive.net/static/images/jackets/267.jpg) | Urban Night | CLAZZIQUAI | hYO |
+| ![](https://v-archive.net/static/images/jackets/170.jpg) | Urban Night | EMOTIONAL S. | Electronic Boutique |
 | ![](https://v-archive.net/static/images/jackets/369.jpg) | Voyage | TECHNIKA 1 | SOPHI |
 | ![](https://v-archive.net/static/images/jackets/459.jpg) | Voyage | V EXTENSION 2 | makou |
 
