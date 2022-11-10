@@ -13,6 +13,11 @@ V-ARCHIVE에 저장된 유저별 기록을 성과표 단위로 조회하는 API 
 ### Request Body
 없음
 
+## params
+- nickname : 유저닉네임
+- button : one of [4, 5, 6, 8]
+- board : one of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, MX, SC, SC5, SC10, SC15]
+
 ## cURL 예제
 ```
 curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA%BC/board/6/MX' --header 'Content-Type: application/json'
