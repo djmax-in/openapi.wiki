@@ -108,6 +108,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
     "success": false,
     "message": "성과표 찾을 수 없음"
 }
+```
 ### 서버 오류
 #### 500 Inernal Server Error
 ```
