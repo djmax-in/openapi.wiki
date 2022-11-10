@@ -5,7 +5,7 @@ V-ARCHIVE에 저장된 유저별 기록을 성과표 단위로 조회하는 API 
 없음
 
 # API 상세
-## POST /api/archive/{nickname}/board/{button}/{board}
+## GET /api/archive/{nickname}/board/{button}/{board}
 ### Headers
 | key | 필수여부 | 값 |
 | - | - | - |
