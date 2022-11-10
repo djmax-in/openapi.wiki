@@ -79,7 +79,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 #### floor 오브젝트
 | 필드 | 타입 | 설명 |
 |-|-|-|
-| floorNumber | number | 층 수. '미분류' 층은 0 |
+| floorNumber | number | 층 수. '미분류' 층은 0. "SC"성과표는 레벨=층 |
 | patterns | pattern[] | 해당 층의 패턴 리스트 |
 
 #### pattern 오브젝트
