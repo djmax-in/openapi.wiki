@@ -15,8 +15,7 @@ V-ARCHIVE에 저장된 유저별 기록을 성과표 단위로 조회하는 API 
 
 ## cURL 예제
 ```
-curl --location --request POST 'https://v-archive.net/api/archive/내꺼/board/6/MX' \
---header 'Content-Type: application/json' \
+curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA%BC/board/6/MX' --header 'Content-Type: application/json'
 ```
 ## 응답
 ### Headers
