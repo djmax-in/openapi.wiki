@@ -88,7 +88,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 | title | number | 곡ID |
 | name | string| 곡 제목 |
 | pattern | string| 'NM', 'HD', 'MX', 'SC' 중 하나 |
-| score| number | 유저 스코어. 기록 없으면 null |
+| score| string | 유저 스코어. 기록 없으면 null |
 | maxCombo| number | 유저 maxCombo여부 1 or 0. 1이면 맥콤. 기록 없으면 null |
 | dlc | string| dlc명. 콜라보DLC는 'COLLABORATION' |
 | dlcCode| string| dlc코드 |
