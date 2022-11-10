@@ -22,7 +22,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 - Content-Type: application/json; charset=utf-8
 ### 성공
 #### 200 OK
-```
+```json
 {
     "success": true,
     "board": "MX",
@@ -64,10 +64,10 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
                     "dlc": "COLLABORATION",
                     "dlcCode": "MD"
                 },
-            ...
+            //...길어서 생략
             ]
         }
-    ...
+    //...길어서 생략
     ]
 }
 ```
