@@ -40,6 +40,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
                 {
                     "title": 46,
                     "name": "We're All Gonna Die",
+                    "composer": "Pory",
                     "pattern": "MX",
                     "score": "98.64",
                     "maxCombo": 0,
@@ -63,6 +64,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
                 {
                     "title": 476,
                     "name": "PUPA",
+                    "composer": "Ice",
                     "pattern": "MX",
                     "score": "99.32",
                     "maxCombo": 1,
@@ -87,6 +89,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 |-|-|-|
 | title | number | 곡ID |
 | name | string| 곡 제목 |
+| composer | string | 작곡가 |
 | pattern | string| 'NM', 'HD', 'MX', 'SC' 중 하나 |
 | score| string | 유저 스코어. 기록 없으면 null |
 | maxCombo| number | 유저 maxCombo여부 1 or 0. 1이면 맥콤. 기록 없으면 null |
