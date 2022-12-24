@@ -15,7 +15,7 @@ API를 사용하려면 V-ARCHIVE 클라이언트 실행 파일이 위치한 폴�
 
 #### 테스트용 계정 성과표 링크
 https://v-archive.net/archive/DEV/board
-- 테스트용 계정의 기록은 기록이 너무 많이 입력되어있어서 개발 테스트에 방해가 된다싶으면 가끔씩 정리하겠습니다.
+- 테스트용 계정의 기록은 테스트에 방해가 될 정도로 많이 쌓여있으면 가끔씩 정리하겠습니다.
 
 ### 제목이 같은 곡에 대한 처리
 99% 이상의 곡이 유니크한 제목을 가지고 있지만, 일부 제목이 같은 곡들은 DLC명이나 작곡가명을 추가로 지정해야 구분할 수 있습니다. 아래의 제목이 같은 곡들 외에는 곡 제목만 입력하게 구현하는게 더 간단합니다. 작곡가명이나 DLC명까지 정확히 매칭시키기 어려울 수 있기 때문입니다.
@@ -27,21 +27,22 @@ https://v-archive.net/archive/DEV/board
 | ![](https://v-archive.net/static/images/jackets/441.jpg) | Alone | RESPECT | Nauts|
 | ![](https://v-archive.net/static/images/jackets/267.jpg) | Urban Night | CLAZZIQUAI | hYO |
 | ![](https://v-archive.net/static/images/jackets/170.jpg) | Urban Night | EMOTIONAL S. | Electronic Boutique |
-| ![](https://v-archive.net/static/images/jackets/369.jpg) | Voyage | TECHNIKA 1 | SOPHI |
-| ![](https://v-archive.net/static/images/jackets/459.jpg) | Voyage | V EXTENSION 2 | makou |
+| ![](https://v-archive.net/static/images/jackets/369.jpg) | Voyage | TECHNIKA 1 | makou |
+| ![](https://v-archive.net/static/images/jackets/459.jpg) | Voyage | V EXTENSION 2 | SOPHI |
 
-#### DLC명 목록 (2022.08 현재)
+#### DLC명 목록 (2022.12 현재)
 DLC명은 게임내에 표시되는대로 입력해야합니다. 디모팩이라고 해서 DEEMO로 입력하는게 아니라 COLLABORATION 이라고 입력해야 매칭됩니다.
 - RESPECT
 - V EXTENSION
 - V EXTENSION 2
+- V EXTENSION 3
 - PORTABLE 1
 - PORTABLE 2
 - PORTABLE 3
 - EMOTIONAL S.
 - COLLABORATION
 - TRILOGY
-- BLANK SQUARE
+- BLACK SQUARE
 - CLAZZIQUAI
 - TECHNIKA 1
 - TECHNIKA 2
