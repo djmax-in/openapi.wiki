@@ -17,6 +17,7 @@ V-ARCHIVE에 저장된 유저별 기록을 성과표 단위로 조회하는 API 
 - nickname : 유저닉네임
 - button : one of [4, 5, 6, 8]
 - board : one of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, MX, SC, SC5, SC10, SC15]
+  - board 목록 API : https://v-archive.net/db/boards.json
 
 ## cURL 예제
 ```
