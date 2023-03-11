@@ -87,7 +87,7 @@ curl --location --request POST 'https://v-archive.net/client/open/1/score' \
 --data-raw '{
     "name": "Urban Night",
     "dlc":"EMOTIONAL S.",
-    "composer":"hYO",
+    "composer":"Electronic Boutique",
     "button": 6,
     "pattern": "SC",
     "score": 90.9,
