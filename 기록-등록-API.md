@@ -72,7 +72,7 @@ DLC명은 게임내에 표시되는대로 입력해야합니다. 디모팩이라
 {
     "name": "Urban Night",
     "dlc":"EMOTIONAL S.",
-    "composer":"hYO",
+    "composer":"Electronic Boutique",
     "button": 6,
     "pattern": "SC",
     "score": 90.9,
