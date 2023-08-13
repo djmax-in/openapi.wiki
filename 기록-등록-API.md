@@ -38,6 +38,7 @@ DLC명은 게임내에 표시되는대로 입력해야합니다. 디모팩이라
 - V EXTENSION
 - V EXTENSION 2
 - V EXTENSION 3
+- V EXTENSION 4
 - PORTABLE 1
 - PORTABLE 2
 - PORTABLE 3
@@ -50,6 +51,7 @@ DLC명은 게임내에 표시되는대로 입력해야합니다. 디모팩이라
 - TECHNIKA 2
 - TECHNIKA 3
 - TECHNIKA T&Q
+- PREMIUM TRACK (시즌 패스 전용 곡)
 
 # API 상세
 ## POST /client/open/{userNo}/score
