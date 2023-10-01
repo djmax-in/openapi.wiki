@@ -76,7 +76,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 #### patterns 오브젝트
 | 필드 | 타입 | 설명 |
 |-|-|-|
-| [버튼][패턴] | object | 버튼=one of [4B,5B,6B,8B], 패턴=one of ['NM','HD','MX','SC']. 패턴은 있을 때만 존재 |
+| [버튼][패턴] | object | 버튼=one of [4B,5B,6B,8B]<br>패턴=one of ['NM','HD','MX','SC']<br> 패턴은 있을 때만 존재 |
 | [버튼][패턴].score| string | 유저 스코어. 기록 있을 때만 존재 |
 | [버튼][패턴].maxCombo| number | 유저 maxCombo여부 1 or 0. 1이면 맥콤. 기록 있을 때만 존재 |
 | [버튼][패턴].level| number | 패턴 레벨 |
