@@ -52,6 +52,8 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 | tier| object| 현재 티어 정보 |
 | next| object | 다음 티어 정보 |
 
+- 티어 목록 조회 https://v-archive.net/db/tiers.json
+
 ### 실패 - 닉네임 찾지 못함
 #### 404 Not Found
 ```
