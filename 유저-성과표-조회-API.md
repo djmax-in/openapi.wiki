@@ -41,10 +41,11 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
                 {
                     "title": 46,
                     "name": "We're All Gonna Die",
-                    "composer": "Pory",
+                    "composer": "Paul Bazooka",
                     "pattern": "MX",
-                    "score": "98.64",
-                    "maxCombo": 0,
+                    "score": "99.51",
+                    "maxCombo": 1,
+                    "rating": 165.988,
                     "dlc": "RESPECT",
                     "dlcCode": "R"
                 }
@@ -56,21 +57,24 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
                 {
                     "title": 290,
                     "name": "L",
+                    "composer": "Ice",
                     "pattern": "MX",
-                    "score": "99.23",
+                    "score": "99.57",
                     "maxCombo": 1,
+                    "rating": 163.365,
                     "dlc": "COLLABORATION",
                     "dlcCode": "CY"
                 },
                 {
-                    "title": 476,
-                    "name": "PUPA",
-                    "composer": "Ice",
+                    "title": 544,
+                    "name": "LIMBO",
+                    "composer": "Mori+",
                     "pattern": "MX",
-                    "score": "99.32",
+                    "score": "99.72",
                     "maxCombo": 1,
+                    "rating": 166.395,
                     "dlc": "COLLABORATION",
-                    "dlcCode": "MD"
+                    "dlcCode": "EZ2"
                 },
             //...길어서 생략
             ]
@@ -94,6 +98,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 | pattern | string| 'NM', 'HD', 'MX', 'SC' 중 하나 |
 | score| string | 유저 스코어. 기록 없으면 null |
 | maxCombo| number | 유저 maxCombo여부 1 or 0. 1이면 맥콤. 기록 없으면 null |
+| rating | number | 유저 레이팅(티어점수). 기록 없으면 0 |
 | dlc | string| dlc명. 콜라보DLC는 'COLLABORATION' |
 | dlcCode| string| dlc코드 |
 
