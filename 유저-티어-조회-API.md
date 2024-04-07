@@ -40,7 +40,21 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
     "rating": 8800,
     "name": "Platinum I",
     "code": "PT"
-  } 
+  },
+  "topList": [
+    {
+      "name": "NB RANGER - Virgin Force",
+      "button": 6,
+      "pattern": "SC",
+      "level": 12,
+      "floor": "12.2",
+      "maxRating": "180.0",
+      "score": "99.82",
+      "maxCombo": 1,
+      "rating": "174.484"
+    },
+    // 생략
+  ]
 }
 ```
 
@@ -51,6 +65,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 | tierPoint| number | 티어 환산 포인트 |
 | tier| object| 현재 티어 정보 |
 | next| object | 다음 티어 정보 |
+| topList| array | 티어 Top50 리스트 |
 
 - 티어 목록 조회 https://v-archive.net/db/tiers.json
 
