@@ -33,11 +33,23 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
     "success": true,
     "board": "MX",
     "button": "6",
-    "totalCount": 307,
+    "totalCount": 396,
     "floors": [
         {
-            "floorNumber": 11.3,
+            "floorNumber": 10.2,
             "patterns": [
+                {
+                    "title": 553,
+                    "name": "DIE IN",
+                    "composer": "TAK, Sobrem",
+                    "pattern": "MX",
+                    "score": "99.28",
+                    "maxCombo": 1,
+                    "djpower": 65.7688,
+                    "rating": 162.099,
+                    "dlc": "V EXTENSION 4",
+                    "dlcCode": "VE4"
+                },
                 {
                     "title": 46,
                     "name": "We're All Gonna Die",
@@ -45,6 +57,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
                     "pattern": "MX",
                     "score": "99.51",
                     "maxCombo": 1,
+                    "djpower": 66.9576,
                     "rating": 165.988,
                     "dlc": "RESPECT",
                     "dlcCode": "R"
@@ -52,33 +65,22 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
             ]
         },
         {
-            "floorNumber": 11.2,
+            "floorNumber": 10.1,
             "patterns": [
                 {
-                    "title": 290,
-                    "name": "L",
-                    "composer": "Ice",
+                    "title": 147,
+                    "name": "Road Of Death",
+                    "composer": "NieN",
                     "pattern": "MX",
-                    "score": "99.57",
+                    "score": "99.64",
                     "maxCombo": 1,
-                    "rating": 163.365,
-                    "dlc": "COLLABORATION",
-                    "dlcCode": "CY"
-                },
-                {
-                    "title": 544,
-                    "name": "LIMBO",
-                    "composer": "Mori+",
-                    "pattern": "MX",
-                    "score": "99.72",
-                    "maxCombo": 1,
-                    "rating": 166.395,
-                    "dlc": "COLLABORATION",
-                    "dlcCode": "EZ2"
-                },
-            //...길어서 생략
+                    "djpower": 67.4629,
+                    "rating": 166.622,
+                    "dlc": "PORTABLE 1",
+                    "dlcCode": "P1"
+                }
             ]
-        }
+        },
     //...길어서 생략
     ]
 }
@@ -98,6 +100,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 | pattern | string| 'NM', 'HD', 'MX', 'SC' 중 하나 |
 | score| string | 유저 스코어. 기록 없으면 null |
 | maxCombo| number | 유저 maxCombo여부 1 or 0. 1이면 맥콤. 기록 없으면 null |
+| djpower | number | DJPOWER. 기록 없으면 0. 인겜과 0.0001 정도 오차있음 |
 | rating | number | 유저 레이팅(티어점수). 기록 없으면 0 |
 | dlc | string| dlc명. 콜라보DLC는 'COLLABORATION' |
 | dlcCode| string| dlc코드 |
