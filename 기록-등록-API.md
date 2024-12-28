@@ -133,6 +133,15 @@ curl --location --request POST 'https://v-archive.net/client/open/1/score' \
     "message": "2 Songs Found. (input)(name:Urban Night)(composer:)(dlc:)"
 }
 ```
+### 실패 - DB에 없는 패턴일 때 (errorCode : 211)
+#### 404 Not Found
+```
+{
+    "errorCode": 211,
+    "message": "Not Registered Pattern.(input)(name:{name})(composer:{compose})(dlc:{dlc})(button:{button})(pattern:{pattern})"
+}
+```
+
 ### 실패 - 필수값 입력 누락
 #### 400 Bad Request
 ```
