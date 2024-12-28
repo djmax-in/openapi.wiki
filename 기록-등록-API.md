@@ -117,17 +117,19 @@ curl --location --request POST 'https://v-archive.net/client/open/1/score' \
     "update": false
 }
 ```
-### 실패 - 곡 찾지 못함
+### 실패 - 곡 찾지 못함 (errorCode : 201)
 #### 404 Not Found
 ```
 {
+    "errorCode": 201,
     "message": "No Song Found. (input)(name:Urban Nigh)(composer:hYO)(dlc:EMOTIONAL S.)"
 }
 ```
-### 실패 - 제목이 같은 곡이 여러개 찾아짐
+### 실패 - 제목이 같은 곡이 여러개 찾아짐 (errorCode : 202)
 #### 404 Not Found
 ```
 {
+    "errorCode": 202,
     "message": "2 Songs Found. (input)(name:Urban Night)(composer:)(dlc:)"
 }
 ```
