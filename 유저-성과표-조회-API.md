@@ -115,6 +115,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 }
 ```
 ### 실패 - 성과표 찾지 못함 (errorCode: 900)
+- 보통 입력값(button or board) 오류.
 #### 404 Not Found
 ```
 {
