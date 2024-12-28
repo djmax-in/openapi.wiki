@@ -83,19 +83,21 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 | [버튼][패턴].floor | number | 패턴 층수. 층수 부여되었을 때만 존재 |
 | [버튼][패턴].rating | number | 레이팅(티어 점수). 층수 부여되었을 때만 존재 |
 
-### 실패 - 닉네임 찾지 못함
+### 실패 - 닉네임 찾지 못함 (errorCode: 101)
 #### 404 Not Found
 ```
 {
     "success": false,
+    "errorCode": 101,
     "message": "닉네임 찾을 수 없음"
 }
 ```
-### 실패 - 곡 찾지 못함
+### 실패 - 곡 찾지 못함 (errorCode: 201)
 #### 404 Not Found
 ```
 {
     "success": false,
+    "errorCode": 201,
     "message": "title 찾을 수 없음"
 }
 ```
