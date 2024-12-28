@@ -105,19 +105,21 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 | dlc | string| dlc명. 콜라보DLC는 'COLLABORATION' |
 | dlcCode| string| dlc코드 |
 
-### 실패 - 닉네임 찾지 못함
+### 실패 - 닉네임 찾지 못함 (errorCode: 101)
 #### 404 Not Found
 ```
 {
     "success": false,
+    "errorCode": 101,
     "message": "{nickname} 찾을 수 없음"
 }
 ```
-### 실패 - 성과표 찾지 못함
+### 실패 - 성과표 찾지 못함 (errorCode: 900)
 #### 404 Not Found
 ```
 {
     "success": false,
+    "errorCode": 900,
     "message": "성과표 찾을 수 없음"
 }
 ```
