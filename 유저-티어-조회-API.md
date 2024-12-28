@@ -69,15 +69,17 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 
 - 티어 목록 조회 https://v-archive.net/db/tiers.json
 
-### 실패 - 닉네임 찾지 못함
+### 실패 - 닉네임 찾지 못함 (errorCode: 101)
 #### 404 Not Found
 ```
 {
     "success": false,
+    "errorCode": 101,
     "message": "{nickname} 찾을 수 없음"
 }
 ```
-### 실패 - 버튼 찾지 못함
+### 실패 - 버튼 찾지 못함 (errorCode: 900)
+- 보통 입력값(button) 오류
 #### 404 Not Found
 ```
 {
@@ -85,11 +87,12 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
     "message": "버튼 찾을 수 없음"
 }
 ```
-### 실패 - 유저의 티어 정보 없음
+### 실패 - 유저의 티어 정보 없음 (errorCode: 111)
 #### 404 Not Found
 ```
 {
     "success": false,
+    "errorCode": 111,
     "message": "{button}버튼 티어 정보 없음"
 }
 ```
