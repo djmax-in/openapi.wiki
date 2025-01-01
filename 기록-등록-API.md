@@ -142,37 +142,40 @@ curl --location --request POST 'https://v-archive.net/client/open/1/score' \
 }
 ```
 
-### 실패 - 필수값 입력 누락
-#### 400 Bad Request
+### 실패 - 입력값 오류 (errorCode : 900)
+#### 400 Bad Request 
 ```
 {
+    "errorCode": 900,
     "message": "name should not be empty"
 }
 ```
-### 실패 - 타입 오류
-#### 400 Bad Request
+
 ```
 {
+    "errorCode": 900,
     "message": "name must be a string"
 }
 ```
-### 실패 - 값 오류
-#### 400 Bad Request
+
 ```
 {
+    "errorCode": 900,
     "message": "pattern must be one of the following values: NORMAL, HARD, MAXIMUM, SC"
 }
 ```
-#### 400 Bad Request
+
 ```
 {
+    "errorCode": 900,
     "message": "button must be one of the following values: 4, 5, 6, 8"
 }
 ```
-### 서버 오류
+### 서버 오류 (errorCode : 999)
 #### 500 Inernal Server Error
 ```
 {
+    "errorCode": 999,
     "message": "오류 내용"
 }
 ```
