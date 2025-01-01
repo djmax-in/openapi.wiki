@@ -78,15 +78,6 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
     "message": "{nickname} 찾을 수 없음"
 }
 ```
-### 실패 - 버튼 찾지 못함 (errorCode: 900)
-- 보통 입력값(button) 오류
-#### 404 Not Found
-```
-{
-    "success": false,
-    "message": "버튼 찾을 수 없음"
-}
-```
 ### 실패 - 유저의 티어 정보 없음 (errorCode: 111)
 #### 404 Not Found
 ```
@@ -96,10 +87,20 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
     "message": "{button}버튼 티어 정보 없음"
 }
 ```
-### 서버 오류
+### 실패 - 입력값 오류 (errorCode: 900)
+#### 400 Bad Request
+```
+{
+    "success": false,
+    "errorCode": 900,
+    "message": "버튼 찾을 수 없음"
+}
+```
+### 서버 오류 (errorCode: 999)
 #### 500 Inernal Server Error
 ```
 {
+    "errorCode": 999,
     "message": "오류 내용"
 }
 ```
