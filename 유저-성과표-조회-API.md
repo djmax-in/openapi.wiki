@@ -114,9 +114,8 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
     "message": "{nickname} 찾을 수 없음"
 }
 ```
-### 실패 - 성과표 찾지 못함 (errorCode: 900)
-- 보통 입력값(button or board) 오류.
-#### 404 Not Found
+### 실패 - 입력값 오류 (errorCode: 900)
+#### 400 Bad Request
 ```
 {
     "success": false,
@@ -124,10 +123,11 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
     "message": "성과표 찾을 수 없음"
 }
 ```
-### 서버 오류
+### 서버 오류 (errorCode: 999)
 #### 500 Inernal Server Error
 ```
 {
+    "errorCode": 999,
     "message": "오류 내용"
 }
 ```
