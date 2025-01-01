@@ -101,10 +101,11 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
     "message": "title 찾을 수 없음"
 }
 ```
-### 서버 오류
+### 서버 오류 (errorCode : 999)
 #### 500 Inernal Server Error
 ```
 {
+    "errorCode": 999,
     "message": "오류 내용"
 }
 ```
