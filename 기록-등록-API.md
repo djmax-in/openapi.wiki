@@ -18,13 +18,13 @@ https://v-archive.net/archive/DEV/board
 - 테스트용 계정의 기록은 테스트에 방해가 될 정도로 많이 쌓여있으면 가끔씩 정리하겠습니다.
 
 ### 제목이 같은 곡에 대한 처리
-99% 이상의 곡이 유니크한 제목을 가지고 있지만, 일부 제목이 같은 곡들은 DLC명이나 작곡가명을 추가로 지정해야 구분할 수 있습니다. 아래의 제목이 같은 곡들 외에는 곡 제목만 입력하게 구현하는게 더 간단합니다. 작곡가명이나 DLC명까지 정확히 매칭시키기 어려울 수 있기 때문입니다.
+99% 이상의 곡이 유니크한 제목을 가지고 있지만, 일부 제목이 같은 곡들은 PACK 명이나 작곡가명을 추가로 지정해야 구분할 수 있습니다. 아래의 제목이 같은 곡들 외에는 곡 제목만 입력하게 구현하는게 더 간단합니다. 작곡가명이나 PACK 명까지 정확히 매칭시키기 어려울 수 있기 때문입니다.
 
 #### 제목이 같은 곡들 (2023.02 현재)
-| 자켓이미지 | 제목 | DLC | 작곡가 |
+| 자켓이미지 | 제목 | 팩 | 작곡가 |
 |-|-|-|-|
-| ![](https://v-archive.net/static/images/jackets/2.jpg) | Alone | RESPECT | Marshmello |
-| ![](https://v-archive.net/static/images/jackets/441.jpg) | Alone | RESPECT | Nauts|
+| ![](https://v-archive.net/static/images/jackets/2.jpg) | Alone | RESPECT/V | Marshmello |
+| ![](https://v-archive.net/static/images/jackets/441.jpg) | Alone | RESPECT/V | Nauts|
 | ![](https://v-archive.net/static/images/jackets/267.jpg) | Urban Night | CLAZZIQUAI | hYO |
 | ![](https://v-archive.net/static/images/jackets/170.jpg) | Urban Night | EMOTIONAL S. | Electronic Boutique |
 | ![](https://v-archive.net/static/images/jackets/369.jpg) | Voyage | TECHNIKA 1 | makou |
@@ -32,9 +32,10 @@ https://v-archive.net/archive/DEV/board
 | ![](https://v-archive.net/static/images/jackets/320.jpg) | Showdown | TECHNIKA 3 | LeeZu |
 | ![](https://v-archive.net/static/images/jackets/538.jpg) | Showdown | COLLABORATION | Andy Lee |
 
-#### DLC명 목록 (2025.04 현재)
-DLC명은 게임내에 표시되는대로 입력해야합니다. 디모팩이라고 해서 DEEMO로 입력하는게 아니라 COLLABORATION 이라고 입력해야 매칭됩니다.
+#### 팩 목록 (2025.04 현재)
+팩은 게임내에 표시되는대로 입력해야합니다. 디모팩이라고 해서 DEEMO로 입력하는게 아니라 COLLABORATION 이라고 입력해야 매칭됩니다.
 - RESPECT
+- RESPECT/V
 - V EXTENSION
 - V EXTENSION 2
 - V EXTENSION 3
