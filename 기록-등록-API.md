@@ -32,7 +32,7 @@ https://v-archive.net/archive/DEV/board
 | ![](https://v-archive.net/static/images/jackets/320.jpg) | Showdown | TECHNIKA 3 | LeeZu |
 | ![](https://v-archive.net/static/images/jackets/538.jpg) | Showdown | COLLABORATION | Andy Lee |
 
-#### DLC명 목록 (2022.12 현재)
+#### DLC명 목록 (2025.04 현재)
 DLC명은 게임내에 표시되는대로 입력해야합니다. 디모팩이라고 해서 DEEMO로 입력하는게 아니라 COLLABORATION 이라고 입력해야 매칭됩니다.
 - RESPECT
 - V EXTENSION
@@ -40,6 +40,8 @@ DLC명은 게임내에 표시되는대로 입력해야합니다. 디모팩이라
 - V EXTENSION 3
 - V EXTENSION 4
 - V EXTENSION 5
+- V LIBERTY
+- V LIBERTY II
 - PORTABLE 1
 - PORTABLE 2
 - PORTABLE 3
@@ -52,7 +54,6 @@ DLC명은 게임내에 표시되는대로 입력해야합니다. 디모팩이라
 - TECHNIKA 2
 - TECHNIKA 3
 - TECHNIKA T&Q
-- MAPLESTORY
 - CLEAR PASS (시즌 패스 전용 곡)
 
 # API 상세
