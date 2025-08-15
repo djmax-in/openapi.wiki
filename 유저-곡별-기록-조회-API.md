@@ -53,7 +53,8 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
         "score": "99.57",
         "maxCombo": 1,
         "rating": 167.121,
-        "djpower": 75.7415
+        "djpower": 75.7415,
+        "updatedAt": "2024-05-10T19:31:50.000Z"
       }
     },
     "5B": {
@@ -85,6 +86,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 | [버튼][패턴].floor | number | 패턴 층수. 층수 부여되었을 때만 존재 |
 | [버튼][패턴].rating | number | 레이팅(티어 점수). 층수 부여되었을 때만 존재 |
 | [버튼][패턴].djpower| number | DJPOWER |
+| [버튼][패턴].updatedAt| date| 기록일시. 기록 있을 때만 존재 |
 
 ### 실패 - 닉네임 찾지 못함 (errorCode: 101)
 #### 404 Not Found
