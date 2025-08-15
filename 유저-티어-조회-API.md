@@ -51,7 +51,8 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
       "maxRating": "180.0",
       "score": "99.82",
       "maxCombo": 1,
-      "rating": "174.484"
+      "rating": "174.484",
+      "updatedAt": "2024-05-10T19:31:50.000Z"
     },
     // 생략
   ]
