@@ -47,6 +47,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
                     "maxCombo": 1,
                     "djpower": 65.7688,
                     "rating": 162.099,
+                    "updatedAt": "2024-05-10T19:31:50.000Z",
                     "dlc": "V EXTENSION 4",
                     "dlcCode": "VE4"
                 },
@@ -59,6 +60,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
                     "maxCombo": 1,
                     "djpower": 66.9576,
                     "rating": 165.988,
+                    "updatedAt": "2024-05-10T19:31:50.000Z",
                     "dlc": "RESPECT",
                     "dlcCode": "R"
                 }
@@ -76,6 +78,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
                     "maxCombo": 1,
                     "djpower": 67.4629,
                     "rating": 166.622,
+                    "updatedAt": "2024-05-10T19:31:50.000Z",
                     "dlc": "PORTABLE 1",
                     "dlcCode": "P1"
                 }
@@ -102,6 +105,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 | maxCombo| number | 유저 maxCombo여부 1 or 0. 1이면 맥콤. 기록 없으면 null |
 | djpower | number | DJPOWER. 기록 없으면 0. 인겜과 0.0001 정도 오차있음 |
 | rating | number | 유저 레이팅(티어점수). 기록 없으면 0 |
+| updatedAt | date| 기록일시. 기록 없으면 null |
 | dlc | string| dlc명. 콜라보DLC는 'COLLABORATION' |
 | dlcCode| string| dlc코드 |
 
