@@ -5,7 +5,7 @@ V-ARCHIVE에 저장된 최근 활동 유저의 티어 정보를 버튼 단위로
 없음
 
 # API 상세
-## GET /api/archive/{userKey}/tier/{button}
+## GET /api/recentUsers/{userKey}/tier/{button}
 ### Headers
 | key | 필수여부 | 값 |
 | - | - | - |
