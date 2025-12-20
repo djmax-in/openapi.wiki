@@ -15,7 +15,7 @@ V-ARCHIVE에 저장된 최근 활동 유저의 기록을 성과표 단위로 조
 
 ## params
 - userKey : [최근 활동 유저 목록 조회 API](https://github.com/djmax-in/openapi/wiki/%EC%B5%9C%EA%B7%BC-%ED%99%9C%EB%8F%99-%EC%9C%A0%EC%A0%80-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C-API)로 얻은 유저 식별자
-- button : one of [4, 5, 6, 8]. **최근 활동 유저 목록 조회할 때와 동일한 버튼이어야 함**
+- button : one of [4, 5, 6, 8]. **유저 식별자 얻을 때 입력한 버튼이어야 함**
 - board : one of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, MX, SC, SC5, SC10, SC15]
   - board 목록 API : https://v-archive.net/db/boards.json
 
