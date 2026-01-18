@@ -85,7 +85,7 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
     "message": "{nickname} 찾을 수 없음"
 }
 ```
-### 실패 - 유저의 티어 정보 없음 (errorCode: 111)
+### 실패 - 유저의 DJ CLASS 정보 없음 (errorCode: 111)
 #### 404 Not Found
 ```
 {
