@@ -14,9 +14,9 @@ Welcome to the openapi wiki!
 ### [유저 DJ CLASS 조회 API (deprecated)](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-DJ-CLASS-%EC%A1%B0%ED%9A%8C-API)
 
 ## API V2
-### [유저 기록 조회 API](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-%EA%B8%B0%EB%A1%9D-%EC%A1%B0%ED%9A%8C-API-V2)
-### 유저 티어 조회 API
-### 유저 DJCLASS 조회 API
+### [유저 기록 조회 API V2](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-%EA%B8%B0%EB%A1%9D-%EC%A1%B0%ED%9A%8C-API-V2)
+### [유저 티어 조회 API V2](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-%ED%8B%B0%EC%96%B4-%EC%A1%B0%ED%9A%8C-API-V2)
+### [유저 DJCLASS 조회 API V2](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-DJ-CLASS-%EC%A1%B0%ED%9A%8C-API-V2)
 
 ## 통계용 API
 > ※ 호출량/속도 제한 있습니다.<br>동시에 2개 이상 호출하면 `429 Too Many Requests` 발생할 수 있습니다. <br>한번에 1개씩 호출하면 호출 사이에 쉬는 시간 없이 호출 가능합니다.
