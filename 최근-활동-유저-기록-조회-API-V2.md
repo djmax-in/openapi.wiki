@@ -23,4 +23,5 @@ curl --location --request GET 'https://v-archive.net/api/v2/recentUsers/4i82mv/b
 ```
 ## 응답
 이하 [유저 기록 조회 API V2](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-%EA%B8%B0%EB%A1%9D-%EC%A1%B0%ED%9A%8C-API-V2)와 동일
-- 파라메터 없음
+- 필터링/정렬 불가
+- 응답에 nickname 없음
