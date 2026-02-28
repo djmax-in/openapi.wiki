@@ -1,5 +1,5 @@
 # 개요
-V-ARCHIVE에 저장된 유저별 DJ CLASS와 DJ POWER TOP 100을 버튼 단위로 조회하는 API 입니다.
+V-ARCHIVE에 저장된 유저별 DJ CLASS를 버튼 단위로 조회하는 API 입니다.
 
 ### 인증
 없음
