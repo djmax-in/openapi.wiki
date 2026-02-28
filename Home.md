@@ -14,7 +14,7 @@ Welcome to the openapi wiki!
 ### [유저 DJ CLASS 조회 API (deprecated)](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-DJ-CLASS-%EC%A1%B0%ED%9A%8C-API)
 
 ## API V2
-### 유저 기록 조회 API
+### [유저 기록 조회 API](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-%EA%B8%B0%EB%A1%9D-%EC%A1%B0%ED%9A%8C-API-V2)
 ### 유저 티어 조회 API
 ### 유저 DJCLASS 조회 API
 
