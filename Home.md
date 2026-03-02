@@ -1,6 +1,6 @@
 Welcome to the openapi wiki!
 ## DB
-- 곡 목록 https://v-archive.net/db/songs.json
+- 곡 목록 (deprecated) ~https://v-archive.net/db/songs.json~
 - 성과표 목록 https://v-archive.net/db/boards.json
 - 티어 목록 https://v-archive.net/db/tiers.json
 - DLC(팩) 목록 https://v-archive.net/db/dlcs.json
