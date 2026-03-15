@@ -1,4 +1,18 @@
 Welcome to the openapi wiki!
+## OPEN API 정책
+
+V-ARCHIVE OPEN API는 다음 정책에 따라 제공됩니다.
+
+```
+V-ARCHIVE OPEN API는 개인 프로젝트로 제공됩니다.
+
+API 구조 및 데이터는 언제든지 변경되거나 중단될 수 있으며,
+데이터 정확성 및 서비스 가용성은 보장되지 않습니다.
+
+과도한 트래픽이나 API 오남용 등이 발생할 경우, 
+서비스 안정성을 위해 접근이 제한될 수 있습니다.
+```
+
 ## DB
 - 곡 목록 (deprecated) ~https://v-archive.net/db/songs.json~
 - 곡 목록 V2 https://v-archive.net/db/v2/songs.json
