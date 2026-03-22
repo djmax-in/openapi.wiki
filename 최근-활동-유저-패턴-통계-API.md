@@ -5,6 +5,9 @@
 SC패턴은 1\~15렙<br/>
 SC외 패턴은 9\~15렙 일때 조회됩니다.<br/>
 
+## 주의
+**API 응답 느립니다.**
+
 ## API 상세
 
 ### GET /api/v2/recentUsers/tier-pattern
