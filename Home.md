@@ -19,7 +19,7 @@ API 구조 및 데이터는 언제든지 변경되거나 중단될 수 있으며
   - (삭제) `dlc: string`
   - (변경) `floor: number`: 층 수가 아니라 층을 정렬할 수 있는 정수값으로 변경 -> [참고](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-%EA%B8%B0%EB%A1%9D-%EC%A1%B0%ED%9A%8C-API-V2#floor%EC%99%80-floorname)
   - (추가) `floorName: string`: 층 이름 -> [참고](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-%EA%B8%B0%EB%A1%9D-%EC%A1%B0%ED%9A%8C-API-V2#floor%EC%99%80-floorname)
-- 성과표 목록 https://v-archive.net/db/boards.json
+- 성과표 목록 (deprecated) ~https://v-archive.net/db/boards.json~
 - 티어 목록 https://v-archive.net/db/tiers.json
 - DLC(팩) 목록 https://v-archive.net/db/dlcs.json
   - `R`(RESPECT)등은 DLC가 아니지만, 개발 편의를 위해 포함되어있음.
