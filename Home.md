@@ -30,7 +30,7 @@ API 구조 및 데이터는 언제든지 변경되거나 중단될 수 있으며
 ### [유저 티어 조회 API V2](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-%ED%8B%B0%EC%96%B4-%EC%A1%B0%ED%9A%8C-API-V2)
 ### [유저 DJCLASS 조회 API V2](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-DJ-CLASS-%EC%A1%B0%ED%9A%8C-API-V2)
 ### [최근 활동 유저 패턴 통계 API](https://github.com/djmax-in/openapi/wiki/%EC%B5%9C%EA%B7%BC-%ED%99%9C%EB%8F%99-%EC%9C%A0%EC%A0%80-%ED%8C%A8%ED%84%B4-%ED%86%B5%EA%B3%84-API)
-### [조회토큰으로 사용자 조회](https://github.com/djmax-in/openapi/wiki/%EC%A1%B0%ED%9A%8C%ED%86%A0%ED%81%B0%EC%9C%BC%EB%A1%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A1%B0%ED%9A%8C)
+### [조회토큰으로 사용자 조회 API](https://github.com/djmax-in/openapi/wiki/%EC%A1%B0%ED%9A%8C%ED%86%A0%ED%81%B0%EC%9C%BC%EB%A1%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A1%B0%ED%9A%8C-API)
 
 #### Deprectaed
 - [유저 성과표 조회 API (deprecated)](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-%EC%84%B1%EA%B3%BC%ED%91%9C-%EC%A1%B0%ED%9A%8C-API)
