@@ -1,6 +1,6 @@
 # 개요
 
-V-ARCHIVE 마이페이지(https://v-archive.net/mypage)에서 발급한 "Open API 조회토큰"으로 `userNo`와 `nickname`을 조회합니다.<br/>
+V-ARCHIVE 마이페이지( https://v-archive.net/mypage )에서 발급한 "Open API 조회토큰"으로 `userNo`와 `nickname`을 조회합니다.<br/>
 닉네임 변경에 대응이 필요한 유틸 사이트에서 활용하기 위한 목적으로 만들어진 API입니다.<br/>
 참고로, 사용자의 userNo 값은 변하지 않습니다.
 
