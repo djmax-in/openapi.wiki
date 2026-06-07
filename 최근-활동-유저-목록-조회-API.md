@@ -34,12 +34,14 @@ curl --location --request GET 'https://v-archive.net/api/recentUsers?button=8' -
   "userList": [
     {
       "userKey": "203txS",
-      "rating": 7679.109,
+      "rating": 8892.5033,
+      "djPowerConversion": 6335.7343,
       "count": 315
     },
     {
       "userKey": "4i82mv",
-      "rating": 7243.5392,
+      "rating": 9110.0351,
+      "djPowerConversion": 7340.3375,
       "count": 123
     },
     // 길어서 생략
@@ -58,6 +60,7 @@ curl --location --request GET 'https://v-archive.net/api/recentUsers?button=8' -
 |-|-|-|
 | userKey| number | 유저 식별자 |
 | rating | number | 티어점수 (환산포인트) |
+| djPowerConversion| number | 디제이파워 (환산포인트) |
 | count| number | 등록 기록 수 |
 
 ### 실패 - 입력값 오류 (errorCode: 900)
