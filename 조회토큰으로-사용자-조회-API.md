@@ -1,6 +1,6 @@
 # 개요
 
-V-ARCHIVE 마이페이지( https://v-archive.net/mypage )에서 발급한 "Open API 조회토큰"으로 `userNo`와 `nickname`을 조회합니다.<br/>
+V-ARCHIVE 마이페이지( https://v-archive.net/mypage )에서 발급한 "Open API 조회토큰"으로 `userNo`와 `nickname`과 각 버튼의 티어점수, 디클점수를 조회합니다.<br/>
 닉네임 변경에 대응이 필요한 유틸 사이트에서 활용하기 위한 목적으로 만들어진 API입니다.<br/>
 참고로, 사용자의 userNo 값은 변하지 않습니다.
 
@@ -45,15 +45,27 @@ curl 'https://v-archive.net/api/v2/open-token/user' \
 
 - Content-Type: application/json; charset=utf-8
 
-### 성공
+### 성공 응답 예시
 
 #### 200 OK
 
 ```json
 {
   "success": true,
-  "userNo": 12345,
-  "nickname": "닉네임"
+  "userNo": 0,
+  "nickname": "XXXX",
+  "rating4": 8562.8522,
+  "djPowerConversion4": 7709.216,
+  "count4": 423,
+  "rating5": null,
+  "djPowerConversion5": null,
+  "count5": null,
+  "rating6": 1220.3343,
+  "djPowerConversion6": 121.6146,
+  "count6": 17,
+  "rating8": null,
+  "djPowerConversion8": null,
+  "count8": null
 }
 ```
 
@@ -64,8 +76,22 @@ curl 'https://v-archive.net/api/v2/open-token/user' \
 | success | boolean | API 성공 여부 |
 | userNo | number | 유저 번호 |
 | nickname | string | 현재 닉네임 |
-
+| rating4 | number \| null | 4버튼 TOP50 레이팅 환산값 |
+| djPowerConversion4 | number \| null | 4버튼 DJ Power 환산값 |
+| count4 | number \| null | 4버튼 기록 수 |
+| rating5 | number \| null | 5버튼 TOP50 레이팅 환산값 |
+| djPowerConversion5 | number \| null | 5버튼 DJ Power 환산값 |
+| count5 | number \| null | 5버튼 기록 수 |
+| rating6 | number \| null | 6버튼 TOP50 레이팅 환산값 |
+| djPowerConversion6 | number \| null | 6버튼 DJ Power 환산값 |
+| count6 | number \| null | 6버튼 기록 수 |
+| rating8 | number \| null | 8버튼 TOP50 레이팅 환산값 |
+| djPowerConversion8 | number \| null | 8버튼 DJ Power 환산값 |
+| count8 | number \| null | 8버튼 기록 수 |
 ---
+
+📌 (중요) 각 버튼의 티어점수, 디클점수 등은 **cache된 값**이며, <br>
+사용자가 직접 V-ARCHIVE 클라이언트를 실행하거나, Overall 성과표 등에 접속할 때 갱신됩니다.
 
 ### 실패
 
@@ -98,3 +124,4 @@ curl 'https://v-archive.net/api/v2/open-token/user' \
 - 닉네임이 변경되어도 같은 조회토큰으로 현재 닉네임을 조회할 수 있습니다.
 - 조회토큰은 URL query가 아닌 `Authorization` 헤더로 전달해야 합니다.
 - 조회토큰은 V-ARCHIVE 마이페이지에서 발급하고 복사할 수 있습니다.
+- (중요) 각 버튼의 티어점수, 디클점수는 cache된 값이며, 유저 본인이 V-ARCHIVE의 Overall 성과표 등에 접속할 때 갱신됩니다.
