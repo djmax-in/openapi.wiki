@@ -124,4 +124,5 @@ curl 'https://v-archive.net/api/v2/open-token/user' \
 - 닉네임이 변경되어도 같은 조회토큰으로 현재 닉네임을 조회할 수 있습니다.
 - 조회토큰은 URL query가 아닌 `Authorization` 헤더로 전달해야 합니다.
 - 조회토큰은 V-ARCHIVE 마이페이지에서 발급하고 복사할 수 있습니다.
-- 📌 (중요) 각 버튼의 티어점수, 디클점수는 cache된 값이며, 유저 본인이 V-ARCHIVE의 Overall 성과표 등에 접속할 때 갱신됩니다.
+- 📌 (중요) 각 버튼의 티어점수, 디클점수는 cache된 값이며, <br>
+  사용자가 직접 V-ARCHIVE 클라이언트를 실행하거나, Overall 성과표 등에 접속할 때 갱신됩니다.
