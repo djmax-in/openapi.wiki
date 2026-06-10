@@ -40,20 +40,27 @@ V-ARCHIVE 2.0에서는 성과표(`board`)를 사용자가 커스텀할 수 있�
 ---
 
 # API 상세
+유저의 특정 버튼 플레이 기록을 조회합니다. 플레이 기록이 있는 패턴만 반환됩니다.<br>
+`닉네임` 또는 `Open API 조회토큰`(V-ARCHIVE 마이페이지에서 발급)으로 조회할 수 있습니다.
 
-## GET /api/v2/archive/{nickname}/button/{button}
-
-유저의 특정 버튼 플레이 기록을 조회합니다. 플레이 기록이 있는 패턴만 반환됩니다.
-
+## 닉네임으로 조회
+### GET /api/v2/archive/{nickname}/button/{button}
 ### 인증
-
 없음
-
 ### Headers
-
 | key | 필수여부 | 값 |
 | - | - | - |
 | Content-Type | Y | application/json |
+
+## Open API 조회토큰으로 조회
+### GET /api/v2/open-token/archive/button/{button}
+### 인증
+`Authorization` 헤더에 Open API 조회토큰 입력
+### Headers
+| key | 필수여부 | 값 |
+| - | - | - |
+| Content-Type | Y | application/json |
+| Authorization | Y | Open API 조회토큰 |
 
 ### Request Body
 
@@ -63,10 +70,10 @@ V-ARCHIVE 2.0에서는 성과표(`board`)를 사용자가 커스텀할 수 있�
 
 ## Path 파라미터
 
-| 파라미터 | 타입 | 설명 |
-|-|-|-|
-| nickname | string | 닉네임 |
-| button | number | 4, 5, 6, 8 중 하나 |
+| 파라미터 | 타입 | 설명 | 비고 |
+|-|-|-|-|
+| nickname | string | 닉네임 | 닉네임으로 조회 API인 경우에만 |
+| button | number | 4, 5, 6, 8 중 하나 | |
 
 ## Query 파라미터 — 필터링
 
