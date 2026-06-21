@@ -5,7 +5,8 @@ V-ARCHIVE에 저장된 유저별 DJ CLASS를 버튼 단위로 조회하는 API �
 없음
 
 # API 상세
-## GET /api/v2/archive/{nickname}/djClass/{button}
+## 📌 닉네임으로 조회
+### GET /api/v2/archive/{nickname}/djClass/{button}
 ### Headers
 | key | 필수여부 | 값 |
 | - | - | - |
@@ -13,13 +14,23 @@ V-ARCHIVE에 저장된 유저별 DJ CLASS를 버튼 단위로 조회하는 API �
 ### Request Body
 없음
 
+## 📌 Open API 조회토큰으로 조회
+### GET /api/v2/open-token/archive/djClass/{button}
+### 인증
+`Authorization` 헤더에 Open API 조회토큰 입력
+### Headers
+| key | 필수여부 | 값 |
+| - | - | - |
+| Content-Type | Y | application/json |
+| Authorization | Y | Open API 조회토큰 |
+
 ## params
 - nickname : 유저닉네임
 - button : one of [4, 5, 6, 8]
 
 ## cURL 예제
 ```
-curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA%BC/djClass/6' --header 'Content-Type: application/json'
+curl --location --request GET 'https://v-archive.net/api/archive/DEV/djClass/6' --header 'Content-Type: application/json'
 ```
 ## 응답
 ### Headers
@@ -29,6 +40,8 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 ```jsonc
 {
     "success": true,
+    "userNo": 1,
+    "nickname": "DEV",
     "djPowerSum": 7707.418,
     "djPowerConversion": 8385.9047,
     "maxDjPower": 9190.92,
@@ -39,6 +52,8 @@ curl --location --request GET 'https://v-archive.net/api/archive/%EB%82%B4%EA%BA
 | 필드 | 타입 | 설명 |
 |-|-|-|
 | success | bool | API 성공 여부 |
+| userNo | number | 유저번호(불변값) |
+| nickname | string | 유저닉네임(가변값) |
 | djPowerSum | number | 유저 djpower TOP 100 합계 |
 | djPowerConversion | number | djpower 합계 환산점수 |
 | maxDjPower | number | djpower 이론치 |
