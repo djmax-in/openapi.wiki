@@ -143,6 +143,7 @@ curl 'https://v-archive.net/api/v2/archive/DEV/button/6?title=1'
 ```json
 {
   "success": true,
+  "userNo": 1,
   "nickname": "DEV",
   "button": 6,
   "count": 2,
@@ -190,7 +191,8 @@ curl 'https://v-archive.net/api/v2/archive/DEV/button/6?title=1'
 | 필드 | 타입 | 설명 |
 |-|-|-|
 | success | boolean | API 성공 여부 |
-| nickname | string | 유저 닉네임 |
+| userNo | number | 유저번호(불변값) |
+| nickname | string | 유저닉네임(가변값) |
 | button | number | 조회한 버튼 |
 | count | number | 반환된 레코드 수 |
 | records | record[] | 레코드 배열 |
