@@ -43,7 +43,7 @@ V-ARCHIVE 2.0에서는 성과표(`board`)를 사용자가 커스텀할 수 있�
 유저의 특정 버튼 플레이 기록을 조회합니다. 플레이 기록이 있는 패턴만 반환됩니다.<br>
 `닉네임` 또는 `Open API 조회토큰`(V-ARCHIVE 마이페이지에서 발급)으로 조회할 수 있습니다.
 
-## 닉네임으로 조회
+## 📌 닉네임으로 조회
 ### GET /api/v2/archive/{nickname}/button/{button}
 ### 인증
 없음
@@ -52,7 +52,7 @@ V-ARCHIVE 2.0에서는 성과표(`board`)를 사용자가 커스텀할 수 있�
 | - | - | - |
 | Content-Type | Y | application/json |
 
-## Open API 조회토큰으로 조회
+## 📌 Open API 조회토큰으로 조회
 ### GET /api/v2/open-token/archive/button/{button}
 ### 인증
 `Authorization` 헤더에 Open API 조회토큰 입력
