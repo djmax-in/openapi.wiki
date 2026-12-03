@@ -72,6 +72,7 @@ https://v-archive.net/archive/DEV/board
 | composer | string | N | 작곡가 명 | "hYO" |
 | button | number | Y | 버튼개수 | 6 |
 | pattern | string | Y | 패턴. "NORMAL", "HARD", "MAXIMUM", "SC" | "SC" |
+| judge | string 또는 null | N | 판정 모드. "NM", "HD", "MX" 중 하나. 생략하거나 null이면 "NM" | "HD" |
 | score | number | Y | 정확도 | 96.92 | 
 | maxCombo | number | Y | MaxCombo 여부. 1 또는 0 | 0 |
 ```json
